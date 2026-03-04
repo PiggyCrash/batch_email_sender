@@ -1,0 +1,28 @@
+Subject: [Inquiry] Prospective GKS 2026 Master’s Applicant (HPC/JSSP Optimization) – Mohammad Daffa Gashandy
+
+Dear Professor {{ professor_last_name }},
+
+My name is Your Name, and I am a Computer Science graduate (2020-2024) from XYZ. I am writing to express my strong interest in joining your laboratory as a Master’s student through the 2026 GKS-G R&D Track / R-GKS Track.
+
+I have followed your research on {{ research_focus }}, and it aligns perfectly with my professional background in XYZ.
+
+I have developed a research outline focused on XYZ. I also have attached the 1-page worth of my proposal thesis and i estimate the full-draft will be ready in 3-7 days. I believe your guidance would assist me to complete this research.
+
+Here's a quick summary of my research objective: 
+1. XYZ
+2. XYZ
+3. XYZ
+4. XYZ
+5. XYZ
+
+I have attached the following for your review:
+1. CV.
+2. Research Proposal Outline (1-page + 1 reference).
+3. Academic Transcripts.
+
+Would you be available for a brief meeting or a call to discuss if my research interests align with your lab’s current projects? I am highly motivated to serve as a Research/Lab Assistant under your supervision
+
+Thank you for your time and consideration.
+
+Best regards,
+Your Name
